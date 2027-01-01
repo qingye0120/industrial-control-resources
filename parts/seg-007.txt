@@ -1,0 +1,101 @@
+gn-items:center; gap:6px; margin-top:12px; color:var(--teal); font-weight:700}
+  .to-top:hover{text-decoration:underline}
+  @media(max-width:900px){
+    .route-grid{grid-template-columns:repeat(2,1fr)}
+    .section-head{flex-direction:column; align-items:flex-start; gap:8px}
+    .section-head > p{text-align:left; max-width:560px}
+  }
+  @media(max-width:720px){
+    .wrap{width:min(100% - 28px,1080px)}
+    .hero{padding-bottom:46px}
+    .topbar{font-size:11px}
+    .updated{display:none}
+    .hero-inner{padding-top:38px}
+    .lead{font-size:14.5px}
+    .cards,.official-grid,.method-grid{grid-template-columns:1fr}
+    .route-grid{grid-template-columns:1fr}
+    .section{padding-top:40px}
+    .vcard{padding:19px 18px 16px}
+    .vcard h3{font-size:17.5px}
+    .method{padding:25px 20px; border-radius:18px}
+    .official{padding:21px 19px 18px}
+  }
+  @media print{
+    .hero{background:#0B3D36 !important; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+    .vcard,.official,.step{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap topbar">
+    <span class="brand">备赛行动手册 / 2027</span>
+    <span class="updated">链接核实于 2026-12-30</span>
+  </div>
+  <div class="wrap hero-inner">
+    <div class="eyebrow">第四届全国职业技能大赛 · 河南省选拔赛（世赛选拔）</div>
+    <h1>工业控制备赛<br><em>学习资源聚合页</em></h1>
+    <p class="lead">8 个 B 站核实课程 + 2 个官方配套资源，按阶段排好。点开就能学，但记住：视频只是起点，动手才是分数。</p>
+    <div class="chips">
+      <span class="chip"><i></i>省选拔赛：2027 年 1—3 月</span>
+      <span class="chip"><i></i>报名截止（预通知）：2027-01-15 17:00</span>
+      <span class="chip"><i></i>12 周 · 约 235 学时</span>
+      <span class="chip"><i></i>视频 ≤ 25% · 动手 ≥ 3 倍</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn light" href="#videos">查看学习视频 ↓</a>
+      <a class="btn ghost" href="#route">先看学习路线</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="section" id="route">
+    <div class="section-head">
+      <div><span class="kicker">ROADMAP</span><h2>先看路线，再开视频</h2></div>
+      <p>按 12 周备赛路线取用；别屯课，每周都要有能交付的动手产出。</p>
+    </div>
+    <div class="route-grid">
+      <div class="step">
+        <small>PHASE 01 · W1—W2</small>
+        <h3>工艺地基</h3>
+        <p>认元件、看电路图、万用表测通断；练剥线、压接、套线号、按图接线与安全自检。</p>
+        <span class="vids">看第 1、2 个视频</span>
+      </div>
+      <div class="step">
+        <small>PHASE 02 · W3—W4</small>
+        <h3>编程入门</h3>
+        <p>建 TIA Portal 项目，练位逻辑、置位复位、定时计数、比较、顺序控制与 HMI 基础。</p>
+        <span class="vids">第 3 个主线 · 第 4 个当字典 · 1847</span>
+      </div>
+      <div class="step">
+        <small>PHASE 03 · W4—W6</small>
+        <h3>系统联调</h3>
+        <p>HMI 画面、G120 变频器参数与 PLC 联控；实现手 / 自动切换、联锁与故障复位。</p>
+        <span class="vids">看第 5、6 个视频</span>
+      </div>
+      <div class="step">
+        <small>PHASE 04 · W7—W12</small>
+        <h3>限时冲刺</h3>
+        <p>综合题、排故、工艺提速、全真模拟；每次限时并复盘，把错题写进错题本。</p>
+        <span class="vids">第 7 个仿真补充 · 第 8 个经验</span>
+      </div>
+    </div>
+    <p class="route-note"><b>时间提醒：</b>预通知报名截止为 2027-01-15 17:00，不接受个人报名，需由单位统一填报、盖章、汇总上传。报名与训练并行，不要等学好了再报。</p>
+  </section>
+
+  <section class="section" id="videos">
+    <div class="section-head">
+      <div><span class="kicker">BILIBILI · 8 COURSES</span><h2>B 站学习视频</h2></div>
+      <p>点击卡片标题或“打开视频”即可跳转 B 站。按建议顺序看，不必从头刷到尾。</p>
+    </div>
+    <div class="cards">
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">01</span><div class="tags"><span class="tag stage">W1 主线</span><span class="tag topic">电工识图与接线</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV16r9NYZEoT/" target="_blank" rel="noopener">电工看电路图接线 <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>电气知识共享 · 20 集 · 约 4.8 小时</p>
+        <p class="desc">第 1—8 集是点动、自锁、正反转、互锁；配合接线图边看边画，再在 24V 模拟板或实训台接一遍。有余力再看自动往返、星三角、降压启动。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV16r9NYZEoT/" target="_blank" rel="noopener">打开视频 <sp
