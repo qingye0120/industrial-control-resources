@@ -1,0 +1,48 @@
+an>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">02</span><div class="tags"><span class="tag stage pick">W1 选看</span><span class="tag topic">仪表与万用表</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV1ri9cY1Eag/" target="_blank" rel="noopener">零基础自学指针万用表维修电柜安装零基础实操 <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>工控圈 · 42 集 · 约 5.5 小时</p>
+        <p class="desc">只选看直流 / 交流电压、电阻、蜂鸣通断、测漏电、互锁与热继电器；比赛多用数字表，测量思路相通。不要被标题带着一次刷完。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV1ri9cY1Eag/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">03</span><div class="tags"><span class="tag stage">W3—W4 主线</span><span class="tag topic">PLC 编程入门</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV1LqJ1zWEiA/" target="_blank" rel="noopener">西门子 S7-1200 编程入门 <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>电气知识共享 · 约 19.6 小时</p>
+        <p class="desc">硬件与接线、建项目、数据类型、常开常闭 / 线圈、置位复位、定时器、比较、计数器。S7-1500 与 1200 指令思想相通，地址 / 块结构以学校平台为准。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV1LqJ1zWEiA/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">04</span><div class="tags"><span class="tag stage extra">W3—W4 字典</span><span class="tag topic">PLC 补充</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV1nKRsYEEZA/" target="_blank" rel="noopener">西门子 S7-1200 PLC 全面讲解（共 98 讲） <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>电气知识共享 · 约 10.5 小时</p>
+        <p class="desc">不替代主线，不必从头刷。按需查计数器、CPU 面板与扩展、Modbus / USS 通信、变频器参数；遇到学校设备上的具体疑问再看对应讲。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV1nKRsYEEZA/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">05</span><div class="tags"><span class="tag stage pick">W4—W5 选看</span><span class="tag topic">HMI 触摸屏</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV1UZ421B7Gb/" target="_blank" rel="noopener">西门子触摸屏基础应用及提高教程_精彩屏／精智屏 <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>工控圈 · 174 集 · 约 30 小时</p>
+        <p class="desc">只看基础段：软件安装与连接、按钮 / 指示灯 / 输入域、画面切换、报警、配方。按赛场 HMI 型号（如 TP1500 Comfort）选看；画面先能用，再求好看。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV1UZ421B7Gb/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">06</span><div class="tags"><span class="tag stage pick">W5—W6 选看</span><span class="tag topic">G120 变频器</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV1ydKF64EoB/" target="_blank" rel="noopener">西门子 G120 变频器参数设置与实战 <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>工控圈 · 32 集 · 约 17.9 小时</p>
+        <p class="desc">选看工作原理、快速调试 / BOP 面板、直接控制、通讯控制、与西门子 PLC 接线组态。理解命令源、给定源、加减速斜坡、保护与故障复位，不死背参数号。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV1ydKF64EoB/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">07</span><div class="tags"><span class="tag stage extra">W4 / W8 补充</span><span class="tag topic">虚拟仿真</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV14sZNY5Eby/" target="_blank" rel="noopener">【AA】西门子 1200-1500 FACTORY IO 训练课程 2025 版 <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>兰生 PLC 培训-工控老A · 约 15.1 小时</p>
+        <p class="desc">无设备时练 IO 映射、自动流程、分拣 / 装配机械手类项目；用 TIA Portal + PLCSIM（或 Advanced）与 Factory IO 联调。仿真练逻辑与调�
