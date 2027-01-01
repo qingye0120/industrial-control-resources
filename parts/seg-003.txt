@@ -1,0 +1,16 @@
+color:#fff}
+  .tag.stage.pick{background:#FBF0DC; color:#855810}
+  .tag.stage.extra{background:#ECF2F0; color:#38544F}
+  .tag.topic{background:#F2F7F4; color:#46645D; font-weight:600}
+  .vcard h3{margin:0 0 6px; font-size:18.5px; line-height:1.5; letter-spacing:-.01em}
+  .vcard h3 a{color:var(--deep); transition:color .18s ease}
+  .vcard h3 a:hover{color:var(--teal)}
+  .vcard h3 .arr{display:inline-block; margin-left:2px; color:var(--gold); font-weight:700; transform:translateY(-1px)}
+  .meta{margin:0 0 10px; color:var(--muted); font-size:12px; display:flex; flex-wrap:wrap; gap:4px 8px}
+  .meta b{color:#2E5D53; font-weight:600}
+  .desc{margin:0 0 16px; color:#40514D; font-size:13.2px; line-height:1.8}
+  .open{margin-top:auto; display:flex; align-items:center; justify-content:space-between; padding:10px 15px; border-radius:11px; background:var(--teal); color:#fff; font-size:13px; font-weight:700; letter-spacing:.02em; transition:background .18s ease}
+  .open:hover{background:#0A463B}
+  .open span{display:inline-flex; width:23px; height:23px; align-items:center; justify-content:center; border-radius:50%; background:rgba(255,255,255,.16); font-size:12px}
+  .official-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:16px}
+  .
