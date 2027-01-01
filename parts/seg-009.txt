@@ -1,0 +1,55 @@
+�思路，替代不了真实接线、压接与上电测试。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV14sZNY5Eby/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+      <article class="vcard">
+        <div class="vhead"><span class="num">08</span><div class="tags"><span class="tag stage extra">通勤 / 休息看</span><span class="tag topic">赛项经验</span></div></div>
+        <h3><a href="https://www.bilibili.com/video/BV1DXt96CEFz/" target="_blank" rel="noopener">第一届全国技能大赛 工业控制赛项（05 / 14） <span class="arr">↗</span></a></h3>
+        <p class="meta"><b>UP 主：</b>萧晓创 · 第 47 届世赛工业控制项目参赛选手</p>
+        <p class="desc">看选手的训练方法、比赛节奏、程序设计与调试复盘，建立赛项感觉。它是经验分享，不是系统课程，不能替代动手训练。</p>
+        <a class="open" href="https://www.bilibili.com/video/BV1DXt96CEFz/" target="_blank" rel="noopener">打开视频 <span>↗</span></a>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="official">
+    <div class="section-head">
+      <div><span class="kicker">OFFICIAL &amp; BOOK</span><h2>官方平台与配套教材</h2></div>
+      <p>B 站建立直观，官方平台和手册补规范；先确认赛场型号与软件版本，再决定买哪本。</p>
+    </div>
+    <div class="official-grid">
+      <article class="official">
+        <span class="oflabel">免费 · 官方系统课</span>
+        <h3><a href="https://1847.siemens.com.cn/" target="_blank" rel="noopener">西门子 1847 工业学习平台 <span style="color:#B47F1E">↗</span></a></h3>
+        <p>免费注册。作为 B 站主线配套，优先看《S7-1200 跟我学—软件及编程》《TIA Portal 编程和软件应用（一）》，基础学完再看《S7-1500 编程基础》。指令参数与定时器行为以当前版本的 TIA Portal 帮助（F1）和官方手册为准。</p>
+        <a class="open" href="https://1847.siemens.com.cn/" target="_blank" rel="noopener">进入 1847 平台 <span>↗</span></a>
+      </article>
+      <article class="official book">
+        <span class="oflabel">主教材 · 只买一本</span>
+        <h3><a href="http://m.cmpedu.com/books/book/5611607.htm" target="_blank" rel="noopener">《电气控制与PLC应用技术（S7-1500）》 <span style="color:#8A641F">↗</span></a></h3>
+        <p>张静之、刘建华，机械工业出版社。ISBN 978-7-111-81935-6，2026-11-19 出版，定价 69 元。覆盖基本电气控制电路与 S7-1500 应用，配套微课、课件、题库与源程序；先确认赛场 PLC 型号与软件版本再购买。</p>
+        <a class="open" href="http://m.cmpedu.com/books/book/5611607.htm" target="_blank" rel="noopener">查看教材信息 <span>↗</span></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="method" id="method">
+    <span class="kicker">HOW TO LEARN</span>
+    <h2>别把“看过”当成“学会”</h2>
+    <div class="method-grid">
+      <div class="method-item"><span class="mk">01</span><div><h4>视频 ≤ 25%，至少 3 倍时间动手</h4><p>一小时视频至少配三小时实操：画 I/O 表、写程序、接线、测通断、限时调试、写错题本。</p></div></div>
+      <div class="method-item"><span class="mk">02</span><div><h4>关掉视频能独立复现</h4><p>每看完一节，合上视频：复述原理、重画一次图或重做一次程序。能独立做出来，才算学会。</p></div></div>
+      <div class="method-item"><span class="mk">03</span><div><h4>三次过题法</h4><p>① 不限时做对，理解原理；② 限时完成，训练节奏；③ 改题再做（改 I/O、时序、加互锁 / 设故障），训练迁移。</p></div></div>
+      <div class="method-item"><span class="mk">04</span><div><h4>型号不同，方法相通</h4><p>B 站不少课是 S7-1200、200 SMART、三菱或汇川。能迁移的是逻辑、互锁、顺序与调试方法，不是具体地址和参数；赛前问清设备与软件版本。</p></div></div>
+    </div>
+    <div class="safety"><b>安全底线：</b>不模仿视频里的带电操作、短接保护、临时飞线；220/380V 调试必须有教师 / 持证人员在场，遵守实训室制度。软件与手册走学校 / 官方渠道，不使用来源不明的破解包。</div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>工业控制备赛 · 学习资源聚合页</b>　供备赛规划参考。</p>
+    <p>所有链接核实于 2026-12-30。视频内容为第三方公开创作，标题、集数、时长可能更新或下架；如失效，可在 B 站按视频标题或 BV 号搜索。本页不构成官方培训、资质或参赛结果保证。</p>
+    <p>政策与赛事规则以河南省组委会、人社部门与所在单位最新通知为准。报名截止（预通知）2027-01-15 17:00；省选拔赛 2027 年 1—3 月，地�
