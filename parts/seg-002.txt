@@ -1,0 +1,10 @@
+ay:block; margin-top:12px; padding-top:11px; border-top:1px dashed var(--line); color:var(--teal); font-size:12px; font-weight:700; line-height:1.6}
+  .route-note{margin:16px 0 0; padding:12px 16px; border-radius:12px; background:var(--amber); color:#6B4B17; font-size:12.5px; border:1px solid #F1DEBD}
+  .cards{display:grid; grid-template-columns:repeat(2,1fr); gap:16px}
+  .vcard{display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px 22px 18px; box-shadow:0 5px 22px rgba(14,60,50,.045); transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+  .vcard:hover{transform:translateY(-4px); box-shadow:0 16px 36px rgba(14,60,50,.11); border-color:#B9D4CA}
+  .vhead{display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:12px}
+  .num{font-family:Georgia,"Times New Roman",serif; font-size:30px; line-height:1; font-weight:700; color:#D8B26C; letter-spacing:-.02em}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; justify-content:flex-end}
+  .tag{display:inline-flex; align-items:center; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:700; line-height:1.55; white-space:nowrap}
+  .tag.stage{background:#0E5B4F; 
