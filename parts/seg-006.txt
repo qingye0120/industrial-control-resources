@@ -1,0 +1,14 @@
+:0 0 0 36px rgba(242,213,155,.05); pointer-events:none}
+  .method .kicker{color:#E4BC77}
+  .method h2{color:#fff}
+  .method-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px 28px; margin-top:20px; position:relative; z-index:1}
+  .method-item{display:flex; gap:12px; align-items:flex-start; padding:11px 0; border-bottom:1px solid rgba(255,255,255,.1)}
+  .method-item .mk{flex:0 0 auto; width:24px; height:24px; border-radius:50%; background:rgba(241,199,122,.16); border:1px solid rgba(241,199,122,.4); color:#F1C77A; font-size:11px; font-weight:800; display:flex; align-items:center; justify-content:center; margin-top:2px}
+  .method-item h4{margin:0 0 2px; color:#fff; font-size:14px; font-weight:700}
+  .method-item p{margin:0; color:rgba(255,255,255,.72); font-size:12.5px; line-height:1.7}
+  .safety{margin-top:16px; position:relative; z-index:1; padding:14px 16px; border-radius:12px; background:#FBF1E1; color:#6A4917; font-size:12.5px; line-height:1.8; border:1px solid #F0D9B2}
+  .safety b{color:#8A3F1A}
+  footer{margin-top:46px; padding:26px 0 40px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; line-height:1.8}
+  footer p{margin:0 0 5px}
+  footer b{color:#35574F}
+  .to-top{display:inline-flex; ali
